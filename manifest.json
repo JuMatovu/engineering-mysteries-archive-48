@@ -1,0 +1,2193 @@
+{
+  "volume": {
+    "number": 48,
+    "repo": "engineering-mysteries-archive-48",
+    "tag": "archive-v1",
+    "zip": "Engineering-Mysteries-Archive-48.zip",
+    "zip_url": "https://github.com/JuMatovu/engineering-mysteries-archive-48/releases/download/archive-v1/Engineering-Mysteries-Archive-48.zip",
+    "zip_sha256": "bc972512080b12fe58e86590057ac7c194de4f5da85e7ed8945a73daf271193c",
+    "zip_bytes": 429335642,
+    "source_bytes": 429185835,
+    "release_bytes": 845615384,
+    "files": 174,
+    "episodes": [
+      555,
+      556,
+      557,
+      558,
+      559,
+      560,
+      561,
+      562,
+      563,
+      564,
+      565,
+      566,
+      567,
+      568,
+      569,
+      570,
+      571,
+      572,
+      573,
+      574,
+      575,
+      576,
+      577,
+      578,
+      579,
+      580,
+      581,
+      582,
+      583
+    ]
+  },
+  "episodes": [
+    {
+      "number": 555,
+      "title": "Why Websites Use Names Instead of Numbers",
+      "description": "Why Websites Use Names Instead of Numbers — discover the hidden engineering of everyday communications with credited real photographs and original conceptual diagrams.",
+      "category": "Invisible Infrastructure",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 10074106,
+      "archive": "engineering-mysteries-archive-48",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-555-Captions.srt",
+          "role": "captions",
+          "size": 2819,
+          "sha256": "3fb1b4af5e266edc887a534a7d6c32651cda47b6c1eb1a203146e0711954513d",
+          "episode": 555,
+          "zip_path": "555/Engineering-Mysteries-555-Captions.srt",
+          "url": "media/555/Engineering-Mysteries-555-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-555-Credits.txt",
+          "role": "credits",
+          "size": 1373,
+          "sha256": "0583aa109b7bdbd16f396557b7e2f8375c06cac60a1ae1f4e9d7ec4a5ceb53d8",
+          "episode": 555,
+          "zip_path": "555/Engineering-Mysteries-555-Credits.txt",
+          "url": "media/555/Engineering-Mysteries-555-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-555-Narration.txt",
+          "role": "narration",
+          "size": 1720,
+          "sha256": "161f1ece14634eefb8e97e2cbdfd8f4cb766ec65cf22a9b611df2723c24ae163",
+          "episode": 555,
+          "zip_path": "555/Engineering-Mysteries-555-Narration.txt",
+          "url": "media/555/Engineering-Mysteries-555-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-555-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 239638,
+          "sha256": "34d5a2036614af0fceebda8baf184f07f27e28aa5c645ef9307c0ea8d22b2019",
+          "episode": 555,
+          "zip_path": "555/Engineering-Mysteries-555-Thumbnail.jpg",
+          "url": "media/555/Engineering-Mysteries-555-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-555-Why-Websites-Use-Names-Instead-of-Numbers.mp4",
+          "role": "video",
+          "size": 9827313,
+          "sha256": "f1fb2ac0809e4adf716b74a3c154dd694cccdaa5cbcda8bc3141174958b8c0be",
+          "episode": 555,
+          "zip_path": "555/Engineering-Mysteries-555-Why-Websites-Use-Names-Instead-of-Numbers.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-48/releases/download/archive-v1/Engineering-Mysteries-555-Why-Websites-Use-Names-Instead-of-Numbers.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-555-YouTube.txt",
+          "role": "youtube",
+          "size": 1243,
+          "sha256": "94040203ae12053fb9fda6b9a09623a7bfd7fddde8fbe325e9926511f982a641",
+          "episode": 555,
+          "zip_path": "555/Engineering-Mysteries-555-YouTube.txt",
+          "url": "media/555/Engineering-Mysteries-555-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-48/releases/download/archive-v1/Engineering-Mysteries-555-Why-Websites-Use-Names-Instead-of-Numbers.mp4",
+      "sha256": "f1fb2ac0809e4adf716b74a3c154dd694cccdaa5cbcda8bc3141174958b8c0be",
+      "bytes": 9827313,
+      "thumbnail": "media/555/Engineering-Mysteries-555-Thumbnail.jpg"
+    },
+    {
+      "number": 556,
+      "title": "How Internet Data Travels in Little Packets",
+      "description": "How Internet Data Travels in Little Packets — discover the hidden engineering of everyday communications with credited real photographs and original conceptual diagrams.",
+      "category": "Invisible Infrastructure",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 12808408,
+      "archive": "engineering-mysteries-archive-48",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-556-Captions.srt",
+          "role": "captions",
+          "size": 2997,
+          "sha256": "680b282ee0c01c9b27ee9c8ccd91f303b49c6cbcfde9e704cc3ddbc26353534e",
+          "episode": 556,
+          "zip_path": "556/Engineering-Mysteries-556-Captions.srt",
+          "url": "media/556/Engineering-Mysteries-556-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-556-Credits.txt",
+          "role": "credits",
+          "size": 1536,
+          "sha256": "7465d66a25156d118f5611e907f07e7ca56d4234e8a6a28bd875684543edd258",
+          "episode": 556,
+          "zip_path": "556/Engineering-Mysteries-556-Credits.txt",
+          "url": "media/556/Engineering-Mysteries-556-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-556-How-Internet-Data-Travels-in-Little-Packets.mp4",
+          "role": "video",
+          "size": 12518636,
+          "sha256": "dd02be22f65b38fede4aec9bef7e33c1a9efad5cc9b21e3bdfd550f108d762f8",
+          "episode": 556,
+          "zip_path": "556/Engineering-Mysteries-556-How-Internet-Data-Travels-in-Little-Packets.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-48/releases/download/archive-v1/Engineering-Mysteries-556-How-Internet-Data-Travels-in-Little-Packets.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-556-Narration.txt",
+          "role": "narration",
+          "size": 1830,
+          "sha256": "1eb94b7ad5db6bb21b4c3a0762d2f656963b37da092fd30dc160f7a94aca48d7",
+          "episode": 556,
+          "zip_path": "556/Engineering-Mysteries-556-Narration.txt",
+          "url": "media/556/Engineering-Mysteries-556-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-556-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 282001,
+          "sha256": "baed1a4e09f70a8c7ef52b145a0894e7d287caebed04c73c8409bdba3cb185d7",
+          "episode": 556,
+          "zip_path": "556/Engineering-Mysteries-556-Thumbnail.jpg",
+          "url": "media/556/Engineering-Mysteries-556-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-556-YouTube.txt",
+          "role": "youtube",
+          "size": 1408,
+          "sha256": "bae9ac28f47a1edf252955c2ac781f1b1a3d0166037946aebdc3eea1d1bad7d6",
+          "episode": 556,
+          "zip_path": "556/Engineering-Mysteries-556-YouTube.txt",
+          "url": "media/556/Engineering-Mysteries-556-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-48/releases/download/archive-v1/Engineering-Mysteries-556-How-Internet-Data-Travels-in-Little-Packets.mp4",
+      "sha256": "dd02be22f65b38fede4aec9bef7e33c1a9efad5cc9b21e3bdfd550f108d762f8",
+      "bytes": 12518636,
+      "thumbnail": "media/556/Engineering-Mysteries-556-Thumbnail.jpg"
+    },
+    {
+      "number": 557,
+      "title": "Why Popular Videos Can Load From a Nearby City",
+      "description": "When you open a popular video, its data may not travel all the way from the original publisher. So your phone's video playback may depend on copies held in distributed computer systems, quietly bringing content closer.",
+      "category": "Invisible Infrastructure",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 11346771,
+      "archive": "engineering-mysteries-archive-48",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-557-Captions.srt",
+          "role": "captions",
+          "size": 2976,
+          "sha256": "348100b7a459c71221d0ff3f371d6b542e29627da591af76a2160f564283250d",
+          "episode": 557,
+          "zip_path": "557/Engineering-Mysteries-557-Captions.srt",
+          "url": "media/557/Engineering-Mysteries-557-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-557-Credits.txt",
+          "role": "credits",
+          "size": 1200,
+          "sha256": "35888d7a041f8981a49e1751f04ca6c024a1099692e95fef66a8eadefb886ecf",
+          "episode": 557,
+          "zip_path": "557/Engineering-Mysteries-557-Credits.txt",
+          "url": "media/557/Engineering-Mysteries-557-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-557-Narration.txt",
+          "role": "narration",
+          "size": 1604,
+          "sha256": "bea56c0902cb0a71df6d147dcce4db9de1d679fc37adc495c8c9f701f4d9d803",
+          "episode": 557,
+          "zip_path": "557/Engineering-Mysteries-557-Narration.txt",
+          "url": "media/557/Engineering-Mysteries-557-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-557-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 404494,
+          "sha256": "41615410d0a22b5b20d5f3a726ef8dc3e4894e63aa9a27bb85d31ee141d2a549",
+          "episode": 557,
+          "zip_path": "557/Engineering-Mysteries-557-Thumbnail.jpg",
+          "url": "media/557/Engineering-Mysteries-557-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-557-Why-Popular-Videos-Can-Load-Nearby.mp4",
+          "role": "video",
+          "size": 10934974,
+          "sha256": "cc559669913f26dddde7a2c6a37205591677d7938499a4080d17ea2c59e69ebe",
+          "episode": 557,
+          "zip_path": "557/Engineering-Mysteries-557-Why-Popular-Videos-Can-Load-Nearby.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-48/releases/download/archive-v1/Engineering-Mysteries-557-Why-Popular-Videos-Can-Load-Nearby.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-557-YouTube.txt",
+          "role": "youtube",
+          "size": 1523,
+          "sha256": "cacc2755e963deab37edba852aca37ef3b9ab929c060cc89377fe0d87a3d6701",
+          "episode": 557,
+          "zip_path": "557/Engineering-Mysteries-557-YouTube.txt",
+          "url": "media/557/Engineering-Mysteries-557-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-48/releases/download/archive-v1/Engineering-Mysteries-557-Why-Popular-Videos-Can-Load-Nearby.mp4",
+      "sha256": "cc559669913f26dddde7a2c6a37205591677d7938499a4080d17ea2c59e69ebe",
+      "bytes": 10934974,
+      "thumbnail": "media/557/Engineering-Mysteries-557-Thumbnail.jpg"
+    },
+    {
+      "number": 558,
+      "title": "How Underwater Cables Carry More Than One Color of Light",
+      "description": "An undersea communications cable carries many data streams together. The secret can be different wavelengths of light. The invisible wavelengths let many distinct information streams coexist on a slender glass path across long distances.",
+      "category": "Invisible Infrastructure",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 10426544,
+      "archive": "engineering-mysteries-archive-48",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-558-Captions.srt",
+          "role": "captions",
+          "size": 3233,
+          "sha256": "c0d746854b6f46db24d1676aede7dc7952a4ca448612c74fe97fee67c0b94e2e",
+          "episode": 558,
+          "zip_path": "558/Engineering-Mysteries-558-Captions.srt",
+          "url": "media/558/Engineering-Mysteries-558-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-558-Credits.txt",
+          "role": "credits",
+          "size": 1409,
+          "sha256": "88b8292d3761f892ea72f1cf1a7c1e66764943956e602c66003e4b7de5b331a6",
+          "episode": 558,
+          "zip_path": "558/Engineering-Mysteries-558-Credits.txt",
+          "url": "media/558/Engineering-Mysteries-558-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-558-Narration.txt",
+          "role": "narration",
+          "size": 1861,
+          "sha256": "aff8dafb67e33b901669384bc9e07001c66c47ecd1ce384f0e760a123ddf4218",
+          "episode": 558,
+          "zip_path": "558/Engineering-Mysteries-558-Narration.txt",
+          "url": "media/558/Engineering-Mysteries-558-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-558-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 328128,
+          "sha256": "a0731bbd57c2911c0f8f09cac225b1763c7cf7f47ffffa4bdbbf1fbda51a7e2a",
+          "episode": 558,
+          "zip_path": "558/Engineering-Mysteries-558-Thumbnail.jpg",
+          "url": "media/558/Engineering-Mysteries-558-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-558-Underwater-Cables-Carry-More-Than-One-Color.mp4",
+          "role": "video",
+          "size": 10090152,
+          "sha256": "134984b3d177c61ac146dbf12ca536b81caf1e7ebbe88750a99559fb28d3494d",
+          "episode": 558,
+          "zip_path": "558/Engineering-Mysteries-558-Underwater-Cables-Carry-More-Than-One-Color.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-48/releases/download/archive-v1/Engineering-Mysteries-558-Underwater-Cables-Carry-More-Than-One-Color.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-558-YouTube.txt",
+          "role": "youtube",
+          "size": 1761,
+          "sha256": "0f3ee9b248db9c0cedb696e5ea7e5bbf88d60ccb7987f92381ae7dd9caf50dd6",
+          "episode": 558,
+          "zip_path": "558/Engineering-Mysteries-558-YouTube.txt",
+          "url": "media/558/Engineering-Mysteries-558-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-48/releases/download/archive-v1/Engineering-Mysteries-558-Underwater-Cables-Carry-More-Than-One-Color.mp4",
+      "sha256": "134984b3d177c61ac146dbf12ca536b81caf1e7ebbe88750a99559fb28d3494d",
+      "bytes": 10090152,
+      "thumbnail": "media/558/Engineering-Mysteries-558-Thumbnail.jpg"
+    },
+    {
+      "number": 559,
+      "title": "Why Wi-Fi Signals Weaken Behind Walls",
+      "description": "Have you noticed Wi Fi can feel different in another room? Buildings interact with radio waves in several ways. So Wi Fi is not mysteriously vanishing. Ordinary physical interactions between electromagnetic waves and building materials affect what arrives.",
+      "category": "Invisible Infrastructure",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 10940571,
+      "archive": "engineering-mysteries-archive-48",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-559-Captions.srt",
+          "role": "captions",
+          "size": 3157,
+          "sha256": "15305cbe9cbeaf64b018780ca9d8b7349536125ac92bfa90353ba10c483ae0e2",
+          "episode": 559,
+          "zip_path": "559/Engineering-Mysteries-559-Captions.srt",
+          "url": "media/559/Engineering-Mysteries-559-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-559-Credits.txt",
+          "role": "credits",
+          "size": 1446,
+          "sha256": "837629427e5d6b4877acbc93909a69c131f389825b0db43bbc4874b4e29df483",
+          "episode": 559,
+          "zip_path": "559/Engineering-Mysteries-559-Credits.txt",
+          "url": "media/559/Engineering-Mysteries-559-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-559-Narration.txt",
+          "role": "narration",
+          "size": 1751,
+          "sha256": "d5c3033b5502f64777dd45c4b90a1d1358fdcc1f9eb0ab128c472a5b277bf7bc",
+          "episode": 559,
+          "zip_path": "559/Engineering-Mysteries-559-Narration.txt",
+          "url": "media/559/Engineering-Mysteries-559-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-559-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 311860,
+          "sha256": "f8cc06d7e0617f5182db699fe6689256f46d810d366b63905a76cedde9202d5f",
+          "episode": 559,
+          "zip_path": "559/Engineering-Mysteries-559-Thumbnail.jpg",
+          "url": "media/559/Engineering-Mysteries-559-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-559-Why-Wi-Fi-Signals-Weaken-Behind-Walls.mp4",
+          "role": "video",
+          "size": 10620559,
+          "sha256": "3a9c22f02866856a25eeede64dab2129837ee1fdb946fb3cf871cc5ea162c4c9",
+          "episode": 559,
+          "zip_path": "559/Engineering-Mysteries-559-Why-Wi-Fi-Signals-Weaken-Behind-Walls.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-48/releases/download/archive-v1/Engineering-Mysteries-559-Why-Wi-Fi-Signals-Weaken-Behind-Walls.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-559-YouTube.txt",
+          "role": "youtube",
+          "size": 1798,
+          "sha256": "ccb094165aa1eecc532dba3a5094a649e1de6ebc119db4a3ad41bb23b617df5b",
+          "episode": 559,
+          "zip_path": "559/Engineering-Mysteries-559-YouTube.txt",
+          "url": "media/559/Engineering-Mysteries-559-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-48/releases/download/archive-v1/Engineering-Mysteries-559-Why-Wi-Fi-Signals-Weaken-Behind-Walls.mp4",
+      "sha256": "3a9c22f02866856a25eeede64dab2129837ee1fdb946fb3cf871cc5ea162c4c9",
+      "bytes": 10620559,
+      "thumbnail": "media/559/Engineering-Mysteries-559-Thumbnail.jpg"
+    },
+    {
+      "number": 560,
+      "title": "How Antennas Make Radio Signals From Electricity",
+      "description": "A simple metal antenna can help information cross empty space. How does an electrical signal become a radio wave? An antenna links electrical signals with electromagnetic waves. That remarkable transformation is at the heart of radio communication.",
+      "category": "Invisible Infrastructure",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 11813264,
+      "archive": "engineering-mysteries-archive-48",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-560-Captions.srt",
+          "role": "captions",
+          "size": 3202,
+          "sha256": "92abfe25672380d58486a2f369ddbfeebd1bbbbd5288e214aae0883538754faa",
+          "episode": 560,
+          "zip_path": "560/Engineering-Mysteries-560-Captions.srt",
+          "url": "media/560/Engineering-Mysteries-560-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-560-Credits.txt",
+          "role": "credits",
+          "size": 1551,
+          "sha256": "ac3e5245afaafa792883c08d56ef31563f00b3484a2e1f6cd7c7d12237129957",
+          "episode": 560,
+          "zip_path": "560/Engineering-Mysteries-560-Credits.txt",
+          "url": "media/560/Engineering-Mysteries-560-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-560-How-Antennas-Make-Radio-Signals-From-Electricity.mp4",
+          "role": "video",
+          "size": 11453349,
+          "sha256": "fc4359e1e911b2e7826fdf16f4c7bf498a30b2ba18ee2f67e0c1d5b5b8601123",
+          "episode": 560,
+          "zip_path": "560/Engineering-Mysteries-560-How-Antennas-Make-Radio-Signals-From-Electricity.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-48/releases/download/archive-v1/Engineering-Mysteries-560-How-Antennas-Make-Radio-Signals-From-Electricity.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-560-Narration.txt",
+          "role": "narration",
+          "size": 1830,
+          "sha256": "9911ebb8b990ce72a8c6e691a85322c2e83e05d94598da984e8d59e3ec098cae",
+          "episode": 560,
+          "zip_path": "560/Engineering-Mysteries-560-Narration.txt",
+          "url": "media/560/Engineering-Mysteries-560-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-560-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 351426,
+          "sha256": "d6bd858bfe241de5358b29caf01f81dd4739773dcabca04f28c0168044943ed4",
+          "episode": 560,
+          "zip_path": "560/Engineering-Mysteries-560-Thumbnail.jpg",
+          "url": "media/560/Engineering-Mysteries-560-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-560-YouTube.txt",
+          "role": "youtube",
+          "size": 1906,
+          "sha256": "fbe6556fabe67668ca0bfd9e4cca4b738f898bee3a828ce3711dd34a57483b1e",
+          "episode": 560,
+          "zip_path": "560/Engineering-Mysteries-560-YouTube.txt",
+          "url": "media/560/Engineering-Mysteries-560-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-48/releases/download/archive-v1/Engineering-Mysteries-560-How-Antennas-Make-Radio-Signals-From-Electricity.mp4",
+      "sha256": "fc4359e1e911b2e7826fdf16f4c7bf498a30b2ba18ee2f67e0c1d5b5b8601123",
+      "bytes": 11453349,
+      "thumbnail": "media/560/Engineering-Mysteries-560-Thumbnail.jpg"
+    },
+    {
+      "number": 561,
+      "title": "Why Mobile Phones Switch Between Cell Towers",
+      "description": "Why Mobile Phones Switch Between Cell Towers | The science behind everyday connectivity, authentic credited images and original educational schematics.",
+      "category": "Invisible Infrastructure",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 15026453,
+      "archive": "engineering-mysteries-archive-48",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-561-Captions.srt",
+          "role": "captions",
+          "size": 2641,
+          "sha256": "d63a1838b834ac2b82f94b0a58588d1b2b0da2b0ccb3a55829853d609707a555",
+          "episode": 561,
+          "zip_path": "561/Engineering-Mysteries-561-Captions.srt",
+          "url": "media/561/Engineering-Mysteries-561-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-561-Credits.txt",
+          "role": "credits",
+          "size": 2040,
+          "sha256": "41e9f50e3dec14e1f758ae5707abe80cbcf0ee5b4c0b5e082b28d1cb97893561",
+          "episode": 561,
+          "zip_path": "561/Engineering-Mysteries-561-Credits.txt",
+          "url": "media/561/Engineering-Mysteries-561-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-561-Narration.txt",
+          "role": "narration",
+          "size": 1610,
+          "sha256": "9a5707e800f2daf6546a318388c229be1d35f405de8a1cd0abd4d4051942795c",
+          "episode": 561,
+          "zip_path": "561/Engineering-Mysteries-561-Narration.txt",
+          "url": "media/561/Engineering-Mysteries-561-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-561-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 478570,
+          "sha256": "8296e50c8cda0eb58e18c9460f06c00d366a743aeecc360b216163b32ef79d48",
+          "episode": 561,
+          "zip_path": "561/Engineering-Mysteries-561-Thumbnail.jpg",
+          "url": "media/561/Engineering-Mysteries-561-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-561-Why-Phones-Switch-Between-Cell-Towers.mp4",
+          "role": "video",
+          "size": 14539723,
+          "sha256": "cf7912bb68cf9cb4158b4d5246143dfe87553b799174c01d4b69d0d7b3259538",
+          "episode": 561,
+          "zip_path": "561/Engineering-Mysteries-561-Why-Phones-Switch-Between-Cell-Towers.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-48/releases/download/archive-v1/Engineering-Mysteries-561-Why-Phones-Switch-Between-Cell-Towers.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-561-YouTube.txt",
+          "role": "youtube",
+          "size": 1869,
+          "sha256": "4be206da99914863276887de92b3dfae214e244875ffe43c6a761d6b066e4bb8",
+          "episode": 561,
+          "zip_path": "561/Engineering-Mysteries-561-YouTube.txt",
+          "url": "media/561/Engineering-Mysteries-561-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-48/releases/download/archive-v1/Engineering-Mysteries-561-Why-Phones-Switch-Between-Cell-Towers.mp4",
+      "sha256": "cf7912bb68cf9cb4158b4d5246143dfe87553b799174c01d4b69d0d7b3259538",
+      "bytes": 14539723,
+      "thumbnail": "media/561/Engineering-Mysteries-561-Thumbnail.jpg"
+    },
+    {
+      "number": 562,
+      "title": "How Satellite Internet Reaches Remote Places",
+      "description": "How Satellite Internet Reaches Remote Places | The science behind everyday connectivity, authentic credited images and original educational schematics.",
+      "category": "Invisible Infrastructure",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 18582006,
+      "archive": "engineering-mysteries-archive-48",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-562-Captions.srt",
+          "role": "captions",
+          "size": 2794,
+          "sha256": "64d9708bc6f7ad396940415d33041852bdcfb029d144a06351f08edff8505c38",
+          "episode": 562,
+          "zip_path": "562/Engineering-Mysteries-562-Captions.srt",
+          "url": "media/562/Engineering-Mysteries-562-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-562-Credits.txt",
+          "role": "credits",
+          "size": 2137,
+          "sha256": "e84fd9a2f28d5f2842bea56d64067b2a7ec6520da21d17051b4ca3b2698a322d",
+          "episode": 562,
+          "zip_path": "562/Engineering-Mysteries-562-Credits.txt",
+          "url": "media/562/Engineering-Mysteries-562-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-562-How-Satellite-Internet-Reaches-Remote-Places.mp4",
+          "role": "video",
+          "size": 17849577,
+          "sha256": "16e8c989443a0d4f83447be0e43eafd91398bdd26a4779ff4f83cf17dfefda70",
+          "episode": 562,
+          "zip_path": "562/Engineering-Mysteries-562-How-Satellite-Internet-Reaches-Remote-Places.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-48/releases/download/archive-v1/Engineering-Mysteries-562-How-Satellite-Internet-Reaches-Remote-Places.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-562-Narration.txt",
+          "role": "narration",
+          "size": 1695,
+          "sha256": "99812fed6d0059f61e911ea728cf33ba9f0a6d5ac340f4875ca09d6f330d8fe1",
+          "episode": 562,
+          "zip_path": "562/Engineering-Mysteries-562-Narration.txt",
+          "url": "media/562/Engineering-Mysteries-562-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-562-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 723837,
+          "sha256": "e967d4611f4f553d8bb9c8148ba63575555b4a0955d00a3327a93bd10f06f1c7",
+          "episode": 562,
+          "zip_path": "562/Engineering-Mysteries-562-Thumbnail.jpg",
+          "url": "media/562/Engineering-Mysteries-562-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-562-YouTube.txt",
+          "role": "youtube",
+          "size": 1966,
+          "sha256": "31a21b364d3f2f00ebc179849b6d24ab715f11f854edd7a118f1a657d2274194",
+          "episode": 562,
+          "zip_path": "562/Engineering-Mysteries-562-YouTube.txt",
+          "url": "media/562/Engineering-Mysteries-562-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-48/releases/download/archive-v1/Engineering-Mysteries-562-How-Satellite-Internet-Reaches-Remote-Places.mp4",
+      "sha256": "16e8c989443a0d4f83447be0e43eafd91398bdd26a4779ff4f83cf17dfefda70",
+      "bytes": 17849577,
+      "thumbnail": "media/562/Engineering-Mysteries-562-Thumbnail.jpg"
+    },
+    {
+      "number": 563,
+      "title": "Why Ground Station Dishes Track Moving Satellites",
+      "description": "Why Ground Station Dishes Track Moving Satellites | The science behind everyday connectivity, authentic credited images and original educational schematics.",
+      "category": "Invisible Infrastructure",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 26222169,
+      "archive": "engineering-mysteries-archive-48",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-563-Captions.srt",
+          "role": "captions",
+          "size": 2837,
+          "sha256": "92f4973f2ae4c7f9f817ebc8142f00d5f5bdeec115941af1668fac117d11caf3",
+          "episode": 563,
+          "zip_path": "563/Engineering-Mysteries-563-Captions.srt",
+          "url": "media/563/Engineering-Mysteries-563-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-563-Credits.txt",
+          "role": "credits",
+          "size": 3075,
+          "sha256": "54b025a2018c4b4db213b1d3f7f82719af8e2f54acd78a401989629c1e0be736",
+          "episode": 563,
+          "zip_path": "563/Engineering-Mysteries-563-Credits.txt",
+          "url": "media/563/Engineering-Mysteries-563-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-563-Narration.txt",
+          "role": "narration",
+          "size": 1704,
+          "sha256": "49450bf61781914c71b2c0800ef0aab6cdcdd539ceaaccf7f527ce4ec6726594",
+          "episode": 563,
+          "zip_path": "563/Engineering-Mysteries-563-Narration.txt",
+          "url": "media/563/Engineering-Mysteries-563-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-563-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 495363,
+          "sha256": "09112d8dc72e811dfa30d63ef1929dc61bb2684936d01eb2bdf2654af63b7e91",
+          "episode": 563,
+          "zip_path": "563/Engineering-Mysteries-563-Thumbnail.jpg",
+          "url": "media/563/Engineering-Mysteries-563-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-563-Why-Satellite-Dishes-Track-Moving-Satellites.mp4",
+          "role": "video",
+          "size": 25716281,
+          "sha256": "5de92c0c31ac2b6c1ac316b7e4680558965158a7eea3de56f5ade48b77e02b12",
+          "episode": 563,
+          "zip_path": "563/Engineering-Mysteries-563-Why-Satellite-Dishes-Track-Moving-Satellites.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-48/releases/download/archive-v1/Engineering-Mysteries-563-Why-Satellite-Dishes-Track-Moving-Satellites.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-563-YouTube.txt",
+          "role": "youtube",
+          "size": 2909,
+          "sha256": "a57dc64822741e6c94f85ac25700bf21580ea78d73c2dad7c0b827a10b6da376",
+          "episode": 563,
+          "zip_path": "563/Engineering-Mysteries-563-YouTube.txt",
+          "url": "media/563/Engineering-Mysteries-563-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-48/releases/download/archive-v1/Engineering-Mysteries-563-Why-Satellite-Dishes-Track-Moving-Satellites.mp4",
+      "sha256": "5de92c0c31ac2b6c1ac316b7e4680558965158a7eea3de56f5ade48b77e02b12",
+      "bytes": 25716281,
+      "thumbnail": "media/563/Engineering-Mysteries-563-Thumbnail.jpg"
+    },
+    {
+      "number": 564,
+      "title": "How GPS Time Keeps Communications in Sync",
+      "description": "How GPS Time Keeps Communications in Sync | The science behind everyday connectivity, authentic credited images and original educational schematics.",
+      "category": "Invisible Infrastructure",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 16159068,
+      "archive": "engineering-mysteries-archive-48",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-564-Captions.srt",
+          "role": "captions",
+          "size": 2692,
+          "sha256": "0b867e394de8c955aefacb4ea5ee466efec55bef25c091080515e99ec1d48fac",
+          "episode": 564,
+          "zip_path": "564/Engineering-Mysteries-564-Captions.srt",
+          "url": "media/564/Engineering-Mysteries-564-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-564-Credits.txt",
+          "role": "credits",
+          "size": 2145,
+          "sha256": "547712f128fa7c7430116f6728704d270c95e46955f3ad24ef134636a548d00b",
+          "episode": 564,
+          "zip_path": "564/Engineering-Mysteries-564-Credits.txt",
+          "url": "media/564/Engineering-Mysteries-564-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-564-How-GPS-Time-Keeps-Communications-In-Sync.mp4",
+          "role": "video",
+          "size": 15702284,
+          "sha256": "291ac73fcb5c8c43c44dd1e0691018ab8d0490577b1bca6751aeeb12abec164e",
+          "episode": 564,
+          "zip_path": "564/Engineering-Mysteries-564-How-GPS-Time-Keeps-Communications-In-Sync.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-48/releases/download/archive-v1/Engineering-Mysteries-564-How-GPS-Time-Keeps-Communications-In-Sync.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-564-Narration.txt",
+          "role": "narration",
+          "size": 1627,
+          "sha256": "59fd0defd6d982f70d50154fe0bfe3f27506d94d860f1737b1410e9f3408b372",
+          "episode": 564,
+          "zip_path": "564/Engineering-Mysteries-564-Narration.txt",
+          "url": "media/564/Engineering-Mysteries-564-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-564-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 448349,
+          "sha256": "a075be7b0d48d221db00e61490ac73824bfb5813e770419f583c876d575e18ee",
+          "episode": 564,
+          "zip_path": "564/Engineering-Mysteries-564-Thumbnail.jpg",
+          "url": "media/564/Engineering-Mysteries-564-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-564-YouTube.txt",
+          "role": "youtube",
+          "size": 1971,
+          "sha256": "dba80b2ce3d1a1ecda6463f2e15317af6e7dc579957ef7fd9ae8a585b397e9b3",
+          "episode": 564,
+          "zip_path": "564/Engineering-Mysteries-564-YouTube.txt",
+          "url": "media/564/Engineering-Mysteries-564-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-48/releases/download/archive-v1/Engineering-Mysteries-564-How-GPS-Time-Keeps-Communications-In-Sync.mp4",
+      "sha256": "291ac73fcb5c8c43c44dd1e0691018ab8d0490577b1bca6751aeeb12abec164e",
+      "bytes": 15702284,
+      "thumbnail": "media/564/Engineering-Mysteries-564-Thumbnail.jpg"
+    },
+    {
+      "number": 565,
+      "title": "Why Internet Servers Are Stacked in Racks",
+      "description": "Why Internet Servers Are Stacked in Racks — everyday digital infrastructure explained with credited genuine photographs and original conceptual illustrations.",
+      "category": "Invisible Infrastructure",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 18270460,
+      "archive": "engineering-mysteries-archive-48",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-565-Captions.srt",
+          "role": "captions",
+          "size": 2984,
+          "sha256": "c4de4c6eede51a646e66a2ec65d02c0e880a90bc159cf2b133340a47f8347570",
+          "episode": 565,
+          "zip_path": "565/Engineering-Mysteries-565-Captions.srt",
+          "url": "media/565/Engineering-Mysteries-565-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-565-Credits.txt",
+          "role": "credits",
+          "size": 2096,
+          "sha256": "12241cfd98ab98ee147d7c0e56c1fe1c8ffede4b7d0141a80691738efc768c19",
+          "episode": 565,
+          "zip_path": "565/Engineering-Mysteries-565-Credits.txt",
+          "url": "media/565/Engineering-Mysteries-565-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-565-Narration.txt",
+          "role": "narration",
+          "size": 1817,
+          "sha256": "72637824006c9cacb219c28b782716e027f3c10dfd6741865c988b69de49025b",
+          "episode": 565,
+          "zip_path": "565/Engineering-Mysteries-565-Narration.txt",
+          "url": "media/565/Engineering-Mysteries-565-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-565-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 642562,
+          "sha256": "e028fa0017cf3c7820faaad42b55d92423d0c5e326b2bf04bafd20f0a6a421ba",
+          "episode": 565,
+          "zip_path": "565/Engineering-Mysteries-565-Thumbnail.jpg",
+          "url": "media/565/Engineering-Mysteries-565-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-565-Why-Internet-Servers-Are-Stacked-in-Racks.mp4",
+          "role": "video",
+          "size": 17619040,
+          "sha256": "c11d35d3faa2606f8e89407096f66069b7e19102cabc8d48cb494c452cf2905e",
+          "episode": 565,
+          "zip_path": "565/Engineering-Mysteries-565-Why-Internet-Servers-Are-Stacked-in-Racks.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-48/releases/download/archive-v1/Engineering-Mysteries-565-Why-Internet-Servers-Are-Stacked-in-Racks.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-565-YouTube.txt",
+          "role": "youtube",
+          "size": 1961,
+          "sha256": "67e29b9ea35949f4664a4d46222fe3861ccfeca1a86b139705409191e43f87bf",
+          "episode": 565,
+          "zip_path": "565/Engineering-Mysteries-565-YouTube.txt",
+          "url": "media/565/Engineering-Mysteries-565-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-48/releases/download/archive-v1/Engineering-Mysteries-565-Why-Internet-Servers-Are-Stacked-in-Racks.mp4",
+      "sha256": "c11d35d3faa2606f8e89407096f66069b7e19102cabc8d48cb494c452cf2905e",
+      "bytes": 17619040,
+      "thumbnail": "media/565/Engineering-Mysteries-565-Thumbnail.jpg"
+    },
+    {
+      "number": 566,
+      "title": "How Data Centres Use Outside Air for Cooling",
+      "description": "How Data Centres Use Outside Air for Cooling — everyday digital infrastructure explained with credited genuine photographs and original conceptual illustrations.",
+      "category": "Invisible Infrastructure",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 15140185,
+      "archive": "engineering-mysteries-archive-48",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-566-Captions.srt",
+          "role": "captions",
+          "size": 2937,
+          "sha256": "bf0866f529f1be37bf3ba8d5ea7e51fab337c8c37ad7158930c390a46b0f5894",
+          "episode": 566,
+          "zip_path": "566/Engineering-Mysteries-566-Captions.srt",
+          "url": "media/566/Engineering-Mysteries-566-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-566-Credits.txt",
+          "role": "credits",
+          "size": 1984,
+          "sha256": "ad16c99498acd6ece8648c961202ba336716c3764bee79dac88bde949b0186fe",
+          "episode": 566,
+          "zip_path": "566/Engineering-Mysteries-566-Credits.txt",
+          "url": "media/566/Engineering-Mysteries-566-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-566-How-Data-Centres-Use-Outside-Air-for-Cooling.mp4",
+          "role": "video",
+          "size": 14636132,
+          "sha256": "5bc37f33f4148debcc17fde4b7bdd3264f6a1631d886a51880e322ab5833f340",
+          "episode": 566,
+          "zip_path": "566/Engineering-Mysteries-566-How-Data-Centres-Use-Outside-Air-for-Cooling.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-48/releases/download/archive-v1/Engineering-Mysteries-566-How-Data-Centres-Use-Outside-Air-for-Cooling.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-566-Narration.txt",
+          "role": "narration",
+          "size": 1770,
+          "sha256": "b6fd06200ad484534769e14e54106229233482aafae40f6ee6ffd4d7936d45d1",
+          "episode": 566,
+          "zip_path": "566/Engineering-Mysteries-566-Narration.txt",
+          "url": "media/566/Engineering-Mysteries-566-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-566-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 495510,
+          "sha256": "ae7e9c313a689dad9d2c1fd4afc13524bba67213bf1e39b79be35b5f8cf14a6f",
+          "episode": 566,
+          "zip_path": "566/Engineering-Mysteries-566-Thumbnail.jpg",
+          "url": "media/566/Engineering-Mysteries-566-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-566-YouTube.txt",
+          "role": "youtube",
+          "size": 1852,
+          "sha256": "8ef09526ae9fdc30e0d4464377de893d317d91d152b04fc1d484c7d181dc0121",
+          "episode": 566,
+          "zip_path": "566/Engineering-Mysteries-566-YouTube.txt",
+          "url": "media/566/Engineering-Mysteries-566-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-48/releases/download/archive-v1/Engineering-Mysteries-566-How-Data-Centres-Use-Outside-Air-for-Cooling.mp4",
+      "sha256": "5bc37f33f4148debcc17fde4b7bdd3264f6a1631d886a51880e322ab5833f340",
+      "bytes": 14636132,
+      "thumbnail": "media/566/Engineering-Mysteries-566-Thumbnail.jpg"
+    },
+    {
+      "number": 567,
+      "title": "How Liquid Cooling Helps Powerful Computers",
+      "description": "How Liquid Cooling Helps Powerful Computers — everyday digital infrastructure explained with credited genuine photographs and original conceptual illustrations.",
+      "category": "Invisible Infrastructure",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 13486816,
+      "archive": "engineering-mysteries-archive-48",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-567-Captions.srt",
+          "role": "captions",
+          "size": 2943,
+          "sha256": "78512629f33e070ecbd19c33524576c8101e5bfd407c27eac619c534a2d42f4a",
+          "episode": 567,
+          "zip_path": "567/Engineering-Mysteries-567-Captions.srt",
+          "url": "media/567/Engineering-Mysteries-567-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-567-Credits.txt",
+          "role": "credits",
+          "size": 2355,
+          "sha256": "1ee996781bcbda7b5703ff691e5b43f2fca8797a2f3f911fed70e61cc113dfce",
+          "episode": 567,
+          "zip_path": "567/Engineering-Mysteries-567-Credits.txt",
+          "url": "media/567/Engineering-Mysteries-567-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-567-How-Liquid-Cooling-Helps-Powerful-Computers.mp4",
+          "role": "video",
+          "size": 13044396,
+          "sha256": "0d63e4ace7715b6d2d4cc91ab80bde99f3c4cd497382bce8be95574640488b66",
+          "episode": 567,
+          "zip_path": "567/Engineering-Mysteries-567-How-Liquid-Cooling-Helps-Powerful-Computers.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-48/releases/download/archive-v1/Engineering-Mysteries-567-How-Liquid-Cooling-Helps-Powerful-Computers.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-567-Narration.txt",
+          "role": "narration",
+          "size": 1776,
+          "sha256": "f2208ab7f4603711c41fad25566d232bcbdd67c327622334ed23794e2a01c087",
+          "episode": 567,
+          "zip_path": "567/Engineering-Mysteries-567-Narration.txt",
+          "url": "media/567/Engineering-Mysteries-567-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-567-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 433124,
+          "sha256": "891b97c6113c7be60400ae9f7bacf304af88b9c2c53efd2607406579beb8ce24",
+          "episode": 567,
+          "zip_path": "567/Engineering-Mysteries-567-Thumbnail.jpg",
+          "url": "media/567/Engineering-Mysteries-567-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-567-YouTube.txt",
+          "role": "youtube",
+          "size": 2222,
+          "sha256": "d786f88242593a548594f2cada3c0c92bafda0d3db77c48f74f190f25444079c",
+          "episode": 567,
+          "zip_path": "567/Engineering-Mysteries-567-YouTube.txt",
+          "url": "media/567/Engineering-Mysteries-567-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-48/releases/download/archive-v1/Engineering-Mysteries-567-How-Liquid-Cooling-Helps-Powerful-Computers.mp4",
+      "sha256": "0d63e4ace7715b6d2d4cc91ab80bde99f3c4cd497382bce8be95574640488b66",
+      "bytes": 13044396,
+      "thumbnail": "media/567/Engineering-Mysteries-567-Thumbnail.jpg"
+    },
+    {
+      "number": 568,
+      "title": "Why Data Centres Separate Hot and Cold Air",
+      "description": "Why Data Centres Separate Hot and Cold Air — everyday digital infrastructure explained with credited genuine photographs and original conceptual illustrations.",
+      "category": "Invisible Infrastructure",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 13902381,
+      "archive": "engineering-mysteries-archive-48",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-568-Captions.srt",
+          "role": "captions",
+          "size": 2822,
+          "sha256": "0eb94095c667fa4e2f3bcdcc71fce1d31e450e702126d9e3bfcdecff684ebb1f",
+          "episode": 568,
+          "zip_path": "568/Engineering-Mysteries-568-Captions.srt",
+          "url": "media/568/Engineering-Mysteries-568-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-568-Credits.txt",
+          "role": "credits",
+          "size": 2312,
+          "sha256": "d2f58a9d175328b442bef94e7722d8fc49c9fd0a49cb4194093ac550f3ccb2eb",
+          "episode": 568,
+          "zip_path": "568/Engineering-Mysteries-568-Credits.txt",
+          "url": "media/568/Engineering-Mysteries-568-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-568-Narration.txt",
+          "role": "narration",
+          "size": 1757,
+          "sha256": "7ebf6b00f6524f7b4ae2007c1c4f4d98cc3763fe4657def606aa2c999ad5dfd1",
+          "episode": 568,
+          "zip_path": "568/Engineering-Mysteries-568-Narration.txt",
+          "url": "media/568/Engineering-Mysteries-568-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-568-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 401605,
+          "sha256": "6a3663cfd596fcdaf932688828f2f058c6c169108b3b59c6784f7abe574ab654",
+          "episode": 568,
+          "zip_path": "568/Engineering-Mysteries-568-Thumbnail.jpg",
+          "url": "media/568/Engineering-Mysteries-568-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-568-Why-Data-Centres-Separate-Hot-and-Cold-Air.mp4",
+          "role": "video",
+          "size": 13491707,
+          "sha256": "a257c284ea932a3ac45933715450ac4efb8bcd0e4b1896f52e17b2ccc572c285",
+          "episode": 568,
+          "zip_path": "568/Engineering-Mysteries-568-Why-Data-Centres-Separate-Hot-and-Cold-Air.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-48/releases/download/archive-v1/Engineering-Mysteries-568-Why-Data-Centres-Separate-Hot-and-Cold-Air.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-568-YouTube.txt",
+          "role": "youtube",
+          "size": 2178,
+          "sha256": "93bd201d29ca4654fc91b2f88de3b0b4a0d99f39b61e41877cfc11ee3ec488d7",
+          "episode": 568,
+          "zip_path": "568/Engineering-Mysteries-568-YouTube.txt",
+          "url": "media/568/Engineering-Mysteries-568-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-48/releases/download/archive-v1/Engineering-Mysteries-568-Why-Data-Centres-Separate-Hot-and-Cold-Air.mp4",
+      "sha256": "a257c284ea932a3ac45933715450ac4efb8bcd0e4b1896f52e17b2ccc572c285",
+      "bytes": 13491707,
+      "thumbnail": "media/568/Engineering-Mysteries-568-Thumbnail.jpg"
+    },
+    {
+      "number": 569,
+      "title": "How Internet Services Keep Multiple Copies of Data",
+      "description": "Data replication, synchronized copies, storage tradeoffs and why separate backups still matter. No network access or configuration detail.",
+      "category": "Invisible Infrastructure",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 11007557,
+      "archive": "engineering-mysteries-archive-48",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-569-Captions.srt",
+          "role": "captions",
+          "size": 2712,
+          "sha256": "d91412b7252f0d4114b8a1724c5a97dfe97b2901873cfb061ddb156df0199c90",
+          "episode": 569,
+          "zip_path": "569/Engineering-Mysteries-569-Captions.srt",
+          "url": "media/569/Engineering-Mysteries-569-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-569-Credits.txt",
+          "role": "credits",
+          "size": 1693,
+          "sha256": "b12685cfb60a1cf103e34a5c6fb59cfe4af0d9c0ba723eef1a4201f4fcbfdc00",
+          "episode": 569,
+          "zip_path": "569/Engineering-Mysteries-569-Credits.txt",
+          "url": "media/569/Engineering-Mysteries-569-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-569-How-Internet-Services-Keep-Copies.mp4",
+          "role": "video",
+          "size": 10777626,
+          "sha256": "fd07a03a8abdbffbf16fe71a868f4a845b2741bbc736e1ff4802761561f45055",
+          "episode": 569,
+          "zip_path": "569/Engineering-Mysteries-569-How-Internet-Services-Keep-Copies.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-48/releases/download/archive-v1/Engineering-Mysteries-569-How-Internet-Services-Keep-Copies.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-569-Narration.txt",
+          "role": "narration",
+          "size": 1647,
+          "sha256": "aef51a2394641d63886e58859c9c48ad28750d47396d8fbb70cc3244a7ece7cd",
+          "episode": 569,
+          "zip_path": "569/Engineering-Mysteries-569-Narration.txt",
+          "url": "media/569/Engineering-Mysteries-569-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-569-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 222350,
+          "sha256": "3a8081ff09fb799009738632851a586bc1b2387180f3dc4ec3b44c01e549bc82",
+          "episode": 569,
+          "zip_path": "569/Engineering-Mysteries-569-Thumbnail.jpg",
+          "url": "media/569/Engineering-Mysteries-569-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-569-YouTube.txt",
+          "role": "youtube",
+          "size": 1529,
+          "sha256": "d6485158028a9ae67712cfaf40cdefc1e4b5ad12526377216bb0b114863b6f77",
+          "episode": 569,
+          "zip_path": "569/Engineering-Mysteries-569-YouTube.txt",
+          "url": "media/569/Engineering-Mysteries-569-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-48/releases/download/archive-v1/Engineering-Mysteries-569-How-Internet-Services-Keep-Copies.mp4",
+      "sha256": "fd07a03a8abdbffbf16fe71a868f4a845b2741bbc736e1ff4802761561f45055",
+      "bytes": 10777626,
+      "thumbnail": "media/569/Engineering-Mysteries-569-Thumbnail.jpg"
+    },
+    {
+      "number": 570,
+      "title": "Why Computer Drives Are Sometimes Grouped Together",
+      "description": "Conceptual storage arrays, spreading pieces of files across drives, and the distinction between speed and redundancy.",
+      "category": "Invisible Infrastructure",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 11429638,
+      "archive": "engineering-mysteries-archive-48",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-570-Captions.srt",
+          "role": "captions",
+          "size": 2799,
+          "sha256": "d325b58acaad5b5ba8bbc4ad169132249ab44e855361f5cf9bc74780f8bc9678",
+          "episode": 570,
+          "zip_path": "570/Engineering-Mysteries-570-Captions.srt",
+          "url": "media/570/Engineering-Mysteries-570-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-570-Credits.txt",
+          "role": "credits",
+          "size": 1591,
+          "sha256": "e0f3734fc1cf017c441060db621d94193c8101ed4a0368b5e514c580a74daf9f",
+          "episode": 570,
+          "zip_path": "570/Engineering-Mysteries-570-Credits.txt",
+          "url": "media/570/Engineering-Mysteries-570-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-570-Narration.txt",
+          "role": "narration",
+          "size": 1700,
+          "sha256": "38c83abd1a01934a7aaee176642688a38e39fe4ffa32a582829f06d7bbda22b3",
+          "episode": 570,
+          "zip_path": "570/Engineering-Mysteries-570-Narration.txt",
+          "url": "media/570/Engineering-Mysteries-570-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-570-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 353557,
+          "sha256": "46ec365d7625c0a4054b80a1267b387cfb2c9e45e2be5029ed9c6a4a028a6b88",
+          "episode": 570,
+          "zip_path": "570/Engineering-Mysteries-570-Thumbnail.jpg",
+          "url": "media/570/Engineering-Mysteries-570-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-570-Why-Computer-Drives-Are-Grouped.mp4",
+          "role": "video",
+          "size": 11068585,
+          "sha256": "3de7b3b29541d00019d151b03c789d615c67a8fb1860d21aad6d985546db8830",
+          "episode": 570,
+          "zip_path": "570/Engineering-Mysteries-570-Why-Computer-Drives-Are-Grouped.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-48/releases/download/archive-v1/Engineering-Mysteries-570-Why-Computer-Drives-Are-Grouped.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-570-YouTube.txt",
+          "role": "youtube",
+          "size": 1406,
+          "sha256": "f413c270023eca0c7f4748c31b9cf5bfb3f3c9be71ee5afeded43a43d8883688",
+          "episode": 570,
+          "zip_path": "570/Engineering-Mysteries-570-YouTube.txt",
+          "url": "media/570/Engineering-Mysteries-570-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-48/releases/download/archive-v1/Engineering-Mysteries-570-Why-Computer-Drives-Are-Grouped.mp4",
+      "sha256": "3de7b3b29541d00019d151b03c789d615c67a8fb1860d21aad6d985546db8830",
+      "bytes": 11068585,
+      "thumbnail": "media/570/Engineering-Mysteries-570-Thumbnail.jpg"
+    },
+    {
+      "number": 571,
+      "title": "How Digital Photos Become Smaller Without Looking Smaller",
+      "description": "A real photographic re-encoding demonstration shows why image file size, pixel dimensions and visible quality are different.",
+      "category": "Invisible Infrastructure",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 14647318,
+      "archive": "engineering-mysteries-archive-48",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-571-Captions.srt",
+          "role": "captions",
+          "size": 2855,
+          "sha256": "cd68fadbd4ae1f7b6ebf6cc4ad9d19862977781f3f8b2cf32d51f114bbc6a761",
+          "episode": 571,
+          "zip_path": "571/Engineering-Mysteries-571-Captions.srt",
+          "url": "media/571/Engineering-Mysteries-571-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-571-Credits.txt",
+          "role": "credits",
+          "size": 2380,
+          "sha256": "fbd5c29d2e8d450c82539cb6fd5d8417203db2d67c03697dee64f758b18326c2",
+          "episode": 571,
+          "zip_path": "571/Engineering-Mysteries-571-Credits.txt",
+          "url": "media/571/Engineering-Mysteries-571-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-571-How-Digital-Photos-Get-Smaller.mp4",
+          "role": "video",
+          "size": 14288724,
+          "sha256": "9920ca85f93c5c31db98207eef7b60dda3c14e5481289488771f6f9794d0c46e",
+          "episode": 571,
+          "zip_path": "571/Engineering-Mysteries-571-How-Digital-Photos-Get-Smaller.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-48/releases/download/archive-v1/Engineering-Mysteries-571-How-Digital-Photos-Get-Smaller.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-571-Narration.txt",
+          "role": "narration",
+          "size": 1756,
+          "sha256": "b41b345e3c5dc00641082ebe09a853a23960adef72993f2ff200280b1a458272",
+          "episode": 571,
+          "zip_path": "571/Engineering-Mysteries-571-Narration.txt",
+          "url": "media/571/Engineering-Mysteries-571-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-571-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 349401,
+          "sha256": "70221ac3e32334e588421bf83c9cd1d1ec0e6182e36d3b34824f592351105b47",
+          "episode": 571,
+          "zip_path": "571/Engineering-Mysteries-571-Thumbnail.jpg",
+          "url": "media/571/Engineering-Mysteries-571-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-571-YouTube.txt",
+          "role": "youtube",
+          "size": 2202,
+          "sha256": "544eafe3ec641b82dd27c61ffc61ae930fabf969e6f3c66eea0f1ff3a7329b20",
+          "episode": 571,
+          "zip_path": "571/Engineering-Mysteries-571-YouTube.txt",
+          "url": "media/571/Engineering-Mysteries-571-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-48/releases/download/archive-v1/Engineering-Mysteries-571-How-Digital-Photos-Get-Smaller.mp4",
+      "sha256": "9920ca85f93c5c31db98207eef7b60dda3c14e5481289488771f6f9794d0c46e",
+      "bytes": 14288724,
+      "thumbnail": "media/571/Engineering-Mysteries-571-Thumbnail.jpg"
+    },
+    {
+      "number": 572,
+      "title": "Why Video Calls Sound Bad When the Internet Gets Busy",
+      "description": "Understand delay, jitter, missing data and short playback buffers in real-time voice and video, without network testing or attack details.",
+      "category": "Invisible Infrastructure",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 18246146,
+      "archive": "engineering-mysteries-archive-48",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-572-Captions.srt",
+          "role": "captions",
+          "size": 2820,
+          "sha256": "5fd8fa2acc4bb81329eb30e5a555254e7ffa70a889c839cfce88f95927f9661b",
+          "episode": 572,
+          "zip_path": "572/Engineering-Mysteries-572-Captions.srt",
+          "url": "media/572/Engineering-Mysteries-572-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-572-Credits.txt",
+          "role": "credits",
+          "size": 2022,
+          "sha256": "d8683e1abfe60e76f2ac734f011e12efb2f1b5d0199055877064577ee33d797f",
+          "episode": 572,
+          "zip_path": "572/Engineering-Mysteries-572-Credits.txt",
+          "url": "media/572/Engineering-Mysteries-572-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-572-Narration.txt",
+          "role": "narration",
+          "size": 1687,
+          "sha256": "ca2e4e8f6f9044a3726a2dd70529abfb80a0f05c6342b9db83e4bc268804304a",
+          "episode": 572,
+          "zip_path": "572/Engineering-Mysteries-572-Narration.txt",
+          "url": "media/572/Engineering-Mysteries-572-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-572-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 363698,
+          "sha256": "07a3edbba95b3c45061c413bb2f4922be90eafbb34fbe0b9331149e569145ce6",
+          "episode": 572,
+          "zip_path": "572/Engineering-Mysteries-572-Thumbnail.jpg",
+          "url": "media/572/Engineering-Mysteries-572-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-572-Why-Video-Calls-Sound-Bad.mp4",
+          "role": "video",
+          "size": 17874061,
+          "sha256": "5681b005df537da1a5fcf8828966ca780b14805df7406817a79ac43f336b7197",
+          "episode": 572,
+          "zip_path": "572/Engineering-Mysteries-572-Why-Video-Calls-Sound-Bad.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-48/releases/download/archive-v1/Engineering-Mysteries-572-Why-Video-Calls-Sound-Bad.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-572-YouTube.txt",
+          "role": "youtube",
+          "size": 1858,
+          "sha256": "61f6a36c080d6e0d4c70c959ba61db45beab5e4670eb9bf92d4f58db09bbb6ee",
+          "episode": 572,
+          "zip_path": "572/Engineering-Mysteries-572-YouTube.txt",
+          "url": "media/572/Engineering-Mysteries-572-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-48/releases/download/archive-v1/Engineering-Mysteries-572-Why-Video-Calls-Sound-Bad.mp4",
+      "sha256": "5681b005df537da1a5fcf8828966ca780b14805df7406817a79ac43f336b7197",
+      "bytes": 17874061,
+      "thumbnail": "media/572/Engineering-Mysteries-572-Thumbnail.jpg"
+    },
+    {
+      "number": 573,
+      "title": "How Fibre Connectors Join Tiny Strands of Glass",
+      "description": "How Fibre Connectors Join Tiny Strands of Glass — discover the hidden engineering of everyday infrastructure with credited real imagery and original concepts.",
+      "category": "Invisible Infrastructure",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 11773292,
+      "archive": "engineering-mysteries-archive-48",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-573-Captions.srt",
+          "role": "captions",
+          "size": 2749,
+          "sha256": "7cb0af9690452f6a3cfdac7f54f756144d56deadcf250cd18a6eab58c14d87b1",
+          "episode": 573,
+          "zip_path": "573/Engineering-Mysteries-573-Captions.srt",
+          "url": "media/573/Engineering-Mysteries-573-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-573-Credits.txt",
+          "role": "credits",
+          "size": 1422,
+          "sha256": "6f57f4554d153f87465f0e37557e05988f65636f263c1a2f443eddc4660f5d58",
+          "episode": 573,
+          "zip_path": "573/Engineering-Mysteries-573-Credits.txt",
+          "url": "media/573/Engineering-Mysteries-573-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-573-How-Fibre-Connectors-Join-Tiny-Strands-of-Glass.mp4",
+          "role": "video",
+          "size": 11406581,
+          "sha256": "3d949d96403b65350c51b4058fb076a9e5b1a59da9ba26cec674e5f464b0d36e",
+          "episode": 573,
+          "zip_path": "573/Engineering-Mysteries-573-How-Fibre-Connectors-Join-Tiny-Strands-of-Glass.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-48/releases/download/archive-v1/Engineering-Mysteries-573-How-Fibre-Connectors-Join-Tiny-Strands-of-Glass.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-573-Narration.txt",
+          "role": "narration",
+          "size": 1684,
+          "sha256": "2f282368b3cbdcb44712250cc2a5cafc52fed182419c8bb8f9d281500dae45d5",
+          "episode": 573,
+          "zip_path": "573/Engineering-Mysteries-573-Narration.txt",
+          "url": "media/573/Engineering-Mysteries-573-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-573-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 359576,
+          "sha256": "fa9578d3aa45abd5225f97ff0a2c61a6444e3ed7f2af93b038e6ab3303bcb764",
+          "episode": 573,
+          "zip_path": "573/Engineering-Mysteries-573-Thumbnail.jpg",
+          "url": "media/573/Engineering-Mysteries-573-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-573-YouTube.txt",
+          "role": "youtube",
+          "size": 1280,
+          "sha256": "2b1a6518adadde92b2deb8b82a2e35342f18c87b1db4c6a31ec5b65aab7bbce6",
+          "episode": 573,
+          "zip_path": "573/Engineering-Mysteries-573-YouTube.txt",
+          "url": "media/573/Engineering-Mysteries-573-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-48/releases/download/archive-v1/Engineering-Mysteries-573-How-Fibre-Connectors-Join-Tiny-Strands-of-Glass.mp4",
+      "sha256": "3d949d96403b65350c51b4058fb076a9e5b1a59da9ba26cec674e5f464b0d36e",
+      "bytes": 11406581,
+      "thumbnail": "media/573/Engineering-Mysteries-573-Thumbnail.jpg"
+    },
+    {
+      "number": 574,
+      "title": "Why Printed QR Codes Hold So Much Information",
+      "description": "Why Printed QR Codes Hold So Much Information — discover the hidden engineering of everyday infrastructure with credited real imagery and original concepts.",
+      "category": "Invisible Infrastructure",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 13406897,
+      "archive": "engineering-mysteries-archive-48",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-574-Captions.srt",
+          "role": "captions",
+          "size": 2612,
+          "sha256": "d0c76945024dd66a398cfb07ba6af97b2339c190ae2fa5d2cd1dca3148ce66f3",
+          "episode": 574,
+          "zip_path": "574/Engineering-Mysteries-574-Captions.srt",
+          "url": "media/574/Engineering-Mysteries-574-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-574-Credits.txt",
+          "role": "credits",
+          "size": 1533,
+          "sha256": "e7972e6089b30b86bf88f1549decca8ecaae5878510e2867fa3867170d05648e",
+          "episode": 574,
+          "zip_path": "574/Engineering-Mysteries-574-Credits.txt",
+          "url": "media/574/Engineering-Mysteries-574-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-574-Narration.txt",
+          "role": "narration",
+          "size": 1615,
+          "sha256": "730bf627532f38f195837849572e30cadecd427cd8c04ea76d2309619624601b",
+          "episode": 574,
+          "zip_path": "574/Engineering-Mysteries-574-Narration.txt",
+          "url": "media/574/Engineering-Mysteries-574-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-574-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 382402,
+          "sha256": "a256bb57c0060fa5b7a057884b07ad319eb89538171cdc477df9d313f15400c2",
+          "episode": 574,
+          "zip_path": "574/Engineering-Mysteries-574-Thumbnail.jpg",
+          "url": "media/574/Engineering-Mysteries-574-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-574-Why-Printed-QR-Codes-Hold-So-Much-Information.mp4",
+          "role": "video",
+          "size": 13017346,
+          "sha256": "015c42728dd7d75a4fedcb42a9d3306c11658b0ec96f67dae197dfb13f5566eb",
+          "episode": 574,
+          "zip_path": "574/Engineering-Mysteries-574-Why-Printed-QR-Codes-Hold-So-Much-Information.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-48/releases/download/archive-v1/Engineering-Mysteries-574-Why-Printed-QR-Codes-Hold-So-Much-Information.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-574-YouTube.txt",
+          "role": "youtube",
+          "size": 1389,
+          "sha256": "44535c52e9919d5959c83f1ef50c20aa02390cc26c5eb99250588e87782fc07b",
+          "episode": 574,
+          "zip_path": "574/Engineering-Mysteries-574-YouTube.txt",
+          "url": "media/574/Engineering-Mysteries-574-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-48/releases/download/archive-v1/Engineering-Mysteries-574-Why-Printed-QR-Codes-Hold-So-Much-Information.mp4",
+      "sha256": "015c42728dd7d75a4fedcb42a9d3306c11658b0ec96f67dae197dfb13f5566eb",
+      "bytes": 13017346,
+      "thumbnail": "media/574/Engineering-Mysteries-574-Thumbnail.jpg"
+    },
+    {
+      "number": 575,
+      "title": "How a Radio Station Sends Sound Across a City",
+      "description": "How a Radio Station Sends Sound Across a City — discover the hidden engineering of everyday infrastructure with credited real imagery and original concepts.",
+      "category": "Invisible Infrastructure",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 15935080,
+      "archive": "engineering-mysteries-archive-48",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-575-Captions.srt",
+          "role": "captions",
+          "size": 3137,
+          "sha256": "dc4a1f62ea92c1a11dba220bbe8892acdffe7347c23e20a6ec229433c80ed07f",
+          "episode": 575,
+          "zip_path": "575/Engineering-Mysteries-575-Captions.srt",
+          "url": "media/575/Engineering-Mysteries-575-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-575-Credits.txt",
+          "role": "credits",
+          "size": 1563,
+          "sha256": "26f397f5c3bb226f8243282d3829fd09f821b1db0ed92737bb382247c85e8371",
+          "episode": 575,
+          "zip_path": "575/Engineering-Mysteries-575-Credits.txt",
+          "url": "media/575/Engineering-Mysteries-575-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-575-How-a-Radio-Station-Sends-Sound-Across-a-City.mp4",
+          "role": "video",
+          "size": 15452250,
+          "sha256": "8c37d723796815d5c064c0846aecc6f2721535f1692ef31aa0c48d107e773bc1",
+          "episode": 575,
+          "zip_path": "575/Engineering-Mysteries-575-How-a-Radio-Station-Sends-Sound-Across-a-City.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-48/releases/download/archive-v1/Engineering-Mysteries-575-How-a-Radio-Station-Sends-Sound-Across-a-City.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-575-Narration.txt",
+          "role": "narration",
+          "size": 1868,
+          "sha256": "7650bfe41597afa67bf577df3c4837bbc32b6dd00049167ab7188de6b770906f",
+          "episode": 575,
+          "zip_path": "575/Engineering-Mysteries-575-Narration.txt",
+          "url": "media/575/Engineering-Mysteries-575-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-575-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 474843,
+          "sha256": "9f658ca62ff195cbbaa1c6bfae079f2a24a95bfa0934259122e6c97b397e09f3",
+          "episode": 575,
+          "zip_path": "575/Engineering-Mysteries-575-Thumbnail.jpg",
+          "url": "media/575/Engineering-Mysteries-575-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-575-YouTube.txt",
+          "role": "youtube",
+          "size": 1419,
+          "sha256": "a7233aa8f12819a4ad0985c10aecd17538a20d698fbb3592a1e12a8e57410c88",
+          "episode": 575,
+          "zip_path": "575/Engineering-Mysteries-575-YouTube.txt",
+          "url": "media/575/Engineering-Mysteries-575-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-48/releases/download/archive-v1/Engineering-Mysteries-575-How-a-Radio-Station-Sends-Sound-Across-a-City.mp4",
+      "sha256": "8c37d723796815d5c064c0846aecc6f2721535f1692ef31aa0c48d107e773bc1",
+      "bytes": 15452250,
+      "thumbnail": "media/575/Engineering-Mysteries-575-Thumbnail.jpg"
+    },
+    {
+      "number": 576,
+      "title": "Why Underground Stations Sometimes Breathe Through Street Vents",
+      "description": "Why Underground Stations Sometimes Breathe Through Street Vents — discover the hidden engineering of everyday infrastructure with credited real imagery and original concepts.",
+      "category": "Invisible Infrastructure",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 23552841,
+      "archive": "engineering-mysteries-archive-48",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-576-Captions.srt",
+          "role": "captions",
+          "size": 2851,
+          "sha256": "55a13e2e234d3b8f45326ee56251d7f9c9975c8a6ece47e6bd30e273155630b1",
+          "episode": 576,
+          "zip_path": "576/Engineering-Mysteries-576-Captions.srt",
+          "url": "media/576/Engineering-Mysteries-576-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-576-Credits.txt",
+          "role": "credits",
+          "size": 1831,
+          "sha256": "00b3846e8af996db7d6efabba84567e42b6899ed59edbccb18bda95d4c3447ef",
+          "episode": 576,
+          "zip_path": "576/Engineering-Mysteries-576-Credits.txt",
+          "url": "media/576/Engineering-Mysteries-576-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-576-Narration.txt",
+          "role": "narration",
+          "size": 1752,
+          "sha256": "199370662e267b0e9dc7b5d9f238984e8a637b22ad656754912f65c7c3fb91fe",
+          "episode": 576,
+          "zip_path": "576/Engineering-Mysteries-576-Narration.txt",
+          "url": "media/576/Engineering-Mysteries-576-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-576-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 477192,
+          "sha256": "32ddefe1429d4a93937d1a37a18ed65cc1d13180d5d4584d3bdf05054a8ef38f",
+          "episode": 576,
+          "zip_path": "576/Engineering-Mysteries-576-Thumbnail.jpg",
+          "url": "media/576/Engineering-Mysteries-576-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-576-Why-Underground-Stations-Breathe-Through-Street-Vents.mp4",
+          "role": "video",
+          "size": 23067510,
+          "sha256": "b0460b706051673d3de8d83b4bd0bccad1ca1aed0929154769cb8a021f2907d9",
+          "episode": 576,
+          "zip_path": "576/Engineering-Mysteries-576-Why-Underground-Stations-Breathe-Through-Street-Vents.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-48/releases/download/archive-v1/Engineering-Mysteries-576-Why-Underground-Stations-Breathe-Through-Street-Vents.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-576-YouTube.txt",
+          "role": "youtube",
+          "size": 1705,
+          "sha256": "7ddc241c69287333001f5fb046828e15312b79dfa7aaefa59bc5c54cd08e5db8",
+          "episode": 576,
+          "zip_path": "576/Engineering-Mysteries-576-YouTube.txt",
+          "url": "media/576/Engineering-Mysteries-576-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-48/releases/download/archive-v1/Engineering-Mysteries-576-Why-Underground-Stations-Breathe-Through-Street-Vents.mp4",
+      "sha256": "b0460b706051673d3de8d83b4bd0bccad1ca1aed0929154769cb8a021f2907d9",
+      "bytes": 23067510,
+      "thumbnail": "media/576/Engineering-Mysteries-576-Thumbnail.jpg"
+    },
+    {
+      "number": 577,
+      "title": "How Cities Build Rail Stations Beneath Streets",
+      "description": "How Cities Build Rail Stations Beneath Streets — explore hidden city engineering using authentic credited images, historic photographs and labelled original concept diagrams.",
+      "category": "Invisible Infrastructure",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 17537664,
+      "archive": "engineering-mysteries-archive-48",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-577-Captions.srt",
+          "role": "captions",
+          "size": 2904,
+          "sha256": "55f62bea6489af8ac8f6e800721541fcf9d3f1ce1ee0ef482371a87b2a4d553e",
+          "episode": 577,
+          "zip_path": "577/Engineering-Mysteries-577-Captions.srt",
+          "url": "media/577/Engineering-Mysteries-577-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-577-Credits.txt",
+          "role": "credits",
+          "size": 2198,
+          "sha256": "13eb7b7f9bdc7104d61067939b96f0abd5f8167e16d9d7b692b7988dc97ee8e3",
+          "episode": 577,
+          "zip_path": "577/Engineering-Mysteries-577-Credits.txt",
+          "url": "media/577/Engineering-Mysteries-577-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-577-How-Cities-Build-Rail-Stations-Beneath-Streets.mp4",
+          "role": "video",
+          "size": 16886609,
+          "sha256": "72600eab283bf9c8547a51f1c2ad81b99b406f2a2145c0e154151e4c90ddfac9",
+          "episode": 577,
+          "zip_path": "577/Engineering-Mysteries-577-How-Cities-Build-Rail-Stations-Beneath-Streets.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-48/releases/download/archive-v1/Engineering-Mysteries-577-How-Cities-Build-Rail-Stations-Beneath-Streets.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-577-Narration.txt",
+          "role": "narration",
+          "size": 1771,
+          "sha256": "715e107bc9579c9c09e3395d2bbe0b7ef6ef26e044cfafee6323de234043bbde",
+          "episode": 577,
+          "zip_path": "577/Engineering-Mysteries-577-Narration.txt",
+          "url": "media/577/Engineering-Mysteries-577-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-577-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 642123,
+          "sha256": "a0588dbefe4b0acb56cefd8e2e54312382f7d0905934319eb7cb172f03d7e12b",
+          "episode": 577,
+          "zip_path": "577/Engineering-Mysteries-577-Thumbnail.jpg",
+          "url": "media/577/Engineering-Mysteries-577-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-577-YouTube.txt",
+          "role": "youtube",
+          "size": 2059,
+          "sha256": "51a34a478dfde21fb849818c3e6022dcd857fb4fd2ddd24de4ed0cfdf84980fd",
+          "episode": 577,
+          "zip_path": "577/Engineering-Mysteries-577-YouTube.txt",
+          "url": "media/577/Engineering-Mysteries-577-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-48/releases/download/archive-v1/Engineering-Mysteries-577-How-Cities-Build-Rail-Stations-Beneath-Streets.mp4",
+      "sha256": "72600eab283bf9c8547a51f1c2ad81b99b406f2a2145c0e154151e4c90ddfac9",
+      "bytes": 16886609,
+      "thumbnail": "media/577/Engineering-Mysteries-577-Thumbnail.jpg"
+    },
+    {
+      "number": 578,
+      "title": "Why Metro Platforms Have Raised Tactile Tiles",
+      "description": "Why Metro Platforms Have Raised Tactile Tiles — explore hidden city engineering using authentic credited images, historic photographs and labelled original concept diagrams.",
+      "category": "Invisible Infrastructure",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 18652203,
+      "archive": "engineering-mysteries-archive-48",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-578-Captions.srt",
+          "role": "captions",
+          "size": 2694,
+          "sha256": "ac96a10a65c274ddf72fdaa32abc23773017229f0d4ac25952bbc4201abe15a4",
+          "episode": 578,
+          "zip_path": "578/Engineering-Mysteries-578-Captions.srt",
+          "url": "media/578/Engineering-Mysteries-578-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-578-Credits.txt",
+          "role": "credits",
+          "size": 1886,
+          "sha256": "f79dc8781bdfcb72c29129097a255906ee0bf711680e81d9478c512501f5095c",
+          "episode": 578,
+          "zip_path": "578/Engineering-Mysteries-578-Credits.txt",
+          "url": "media/578/Engineering-Mysteries-578-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-578-Narration.txt",
+          "role": "narration",
+          "size": 1697,
+          "sha256": "f9b3f1b5464d54941135dad3e4994c427500179359d7378e2054a98b6b9104a6",
+          "episode": 578,
+          "zip_path": "578/Engineering-Mysteries-578-Narration.txt",
+          "url": "media/578/Engineering-Mysteries-578-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-578-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 625285,
+          "sha256": "255f19ef397dcd91012767fa7ac32c7148f512367eaab78503a8eda4450ea005",
+          "episode": 578,
+          "zip_path": "578/Engineering-Mysteries-578-Thumbnail.jpg",
+          "url": "media/578/Engineering-Mysteries-578-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-578-Why-Metro-Platforms-Have-Tactile-Tiles.mp4",
+          "role": "video",
+          "size": 18018895,
+          "sha256": "938b806887747518adf507baafd5ddfbf7a8c30bb487ba846bf303bccafcef0e",
+          "episode": 578,
+          "zip_path": "578/Engineering-Mysteries-578-Why-Metro-Platforms-Have-Tactile-Tiles.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-48/releases/download/archive-v1/Engineering-Mysteries-578-Why-Metro-Platforms-Have-Tactile-Tiles.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-578-YouTube.txt",
+          "role": "youtube",
+          "size": 1746,
+          "sha256": "17c9a265d759c5e02b4861d4a4b7daae5dcc957896db1200a8e259fe229aa432",
+          "episode": 578,
+          "zip_path": "578/Engineering-Mysteries-578-YouTube.txt",
+          "url": "media/578/Engineering-Mysteries-578-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-48/releases/download/archive-v1/Engineering-Mysteries-578-Why-Metro-Platforms-Have-Tactile-Tiles.mp4",
+      "sha256": "938b806887747518adf507baafd5ddfbf7a8c30bb487ba846bf303bccafcef0e",
+      "bytes": 18018895,
+      "thumbnail": "media/578/Engineering-Mysteries-578-Thumbnail.jpg"
+    },
+    {
+      "number": 579,
+      "title": "How Underground Rail Stations Bring Daylight Inside",
+      "description": "How Underground Rail Stations Bring Daylight Inside — explore hidden city engineering using authentic credited images, historic photographs and labelled original concept diagrams.",
+      "category": "Invisible Infrastructure",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 17729987,
+      "archive": "engineering-mysteries-archive-48",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-579-Captions.srt",
+          "role": "captions",
+          "size": 2866,
+          "sha256": "0a49f29aa825503a822e39ff10c3bf75e1090836febda026441b3d7fe9547029",
+          "episode": 579,
+          "zip_path": "579/Engineering-Mysteries-579-Captions.srt",
+          "url": "media/579/Engineering-Mysteries-579-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-579-Credits.txt",
+          "role": "credits",
+          "size": 2084,
+          "sha256": "6c6cba9ee4f0b24ea8fe3a31de4d807f91bb939d13991a93f17f77fcb21e2574",
+          "episode": 579,
+          "zip_path": "579/Engineering-Mysteries-579-Credits.txt",
+          "url": "media/579/Engineering-Mysteries-579-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-579-How-Underground-Stations-Bring-Daylight-Inside.mp4",
+          "role": "video",
+          "size": 17209265,
+          "sha256": "24399000965475cd91be069ec9f419bb26f14054aa83de3ec040a099db3ef2ca",
+          "episode": 579,
+          "zip_path": "579/Engineering-Mysteries-579-How-Underground-Stations-Bring-Daylight-Inside.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-48/releases/download/archive-v1/Engineering-Mysteries-579-How-Underground-Stations-Bring-Daylight-Inside.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-579-Narration.txt",
+          "role": "narration",
+          "size": 1767,
+          "sha256": "66e04cb678e01a8ea41ccd8a3890030dec664d0416e07c459241bf607c3ded36",
+          "episode": 579,
+          "zip_path": "579/Engineering-Mysteries-579-Narration.txt",
+          "url": "media/579/Engineering-Mysteries-579-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-579-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 512055,
+          "sha256": "5f7520fda509c40c77280d5b3ff5e474b3d511df2c6d20618d0402ad13c4de1c",
+          "episode": 579,
+          "zip_path": "579/Engineering-Mysteries-579-Thumbnail.jpg",
+          "url": "media/579/Engineering-Mysteries-579-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-579-YouTube.txt",
+          "role": "youtube",
+          "size": 1950,
+          "sha256": "68ae31f9518e930088f5a9f80eeb2b1d714fa94dff629a02a2f05d5daee14e05",
+          "episode": 579,
+          "zip_path": "579/Engineering-Mysteries-579-YouTube.txt",
+          "url": "media/579/Engineering-Mysteries-579-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-48/releases/download/archive-v1/Engineering-Mysteries-579-How-Underground-Stations-Bring-Daylight-Inside.mp4",
+      "sha256": "24399000965475cd91be069ec9f419bb26f14054aa83de3ec040a099db3ef2ca",
+      "bytes": 17209265,
+      "thumbnail": "media/579/Engineering-Mysteries-579-Thumbnail.jpg"
+    },
+    {
+      "number": 580,
+      "title": "Why Underground Tunnels Have an Extra Waterproof Skin",
+      "description": "Why Underground Tunnels Have an Extra Waterproof Skin — explore hidden city engineering using authentic credited images, historic photographs and labelled original concept diagrams.",
+      "category": "Invisible Infrastructure",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 16300281,
+      "archive": "engineering-mysteries-archive-48",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-580-Captions.srt",
+          "role": "captions",
+          "size": 3109,
+          "sha256": "972a645bf50b50ce593fd8d9c0a23b9e0e3ba943bca5bdc5ef94178004273ad9",
+          "episode": 580,
+          "zip_path": "580/Engineering-Mysteries-580-Captions.srt",
+          "url": "media/580/Engineering-Mysteries-580-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-580-Credits.txt",
+          "role": "credits",
+          "size": 2060,
+          "sha256": "bc2836485efbcfa5aee4dff7a1196b52dd44acf31fb8268228e3327ebb78429b",
+          "episode": 580,
+          "zip_path": "580/Engineering-Mysteries-580-Credits.txt",
+          "url": "media/580/Engineering-Mysteries-580-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-580-Narration.txt",
+          "role": "narration",
+          "size": 1874,
+          "sha256": "0dc3a949ce1de49b1f574fdae425e8d4b15bc3287531bdf6d4a9ce1545bc6d5b",
+          "episode": 580,
+          "zip_path": "580/Engineering-Mysteries-580-Narration.txt",
+          "url": "media/580/Engineering-Mysteries-580-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-580-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 671307,
+          "sha256": "2c3b197499ce4a1815c0f4f780d8ced187ee79dcfb3a9be9062a2d4dff5ff1d0",
+          "episode": 580,
+          "zip_path": "580/Engineering-Mysteries-580-Thumbnail.jpg",
+          "url": "media/580/Engineering-Mysteries-580-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-580-Why-Underground-Tunnels-Have-Waterproof-Skins.mp4",
+          "role": "video",
+          "size": 15620003,
+          "sha256": "a07ca658c56b1a4d77a454de12d319fe3c93cbf2d081a0e2370b1526b168d8e4",
+          "episode": 580,
+          "zip_path": "580/Engineering-Mysteries-580-Why-Underground-Tunnels-Have-Waterproof-Skins.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-48/releases/download/archive-v1/Engineering-Mysteries-580-Why-Underground-Tunnels-Have-Waterproof-Skins.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-580-YouTube.txt",
+          "role": "youtube",
+          "size": 1928,
+          "sha256": "3b559d2484aa297faa7e25378b055f59e633275999d4b4151756ad296ee73fb9",
+          "episode": 580,
+          "zip_path": "580/Engineering-Mysteries-580-YouTube.txt",
+          "url": "media/580/Engineering-Mysteries-580-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-48/releases/download/archive-v1/Engineering-Mysteries-580-Why-Underground-Tunnels-Have-Waterproof-Skins.mp4",
+      "sha256": "a07ca658c56b1a4d77a454de12d319fe3c93cbf2d081a0e2370b1526b168d8e4",
+      "bytes": 15620003,
+      "thumbnail": "media/580/Engineering-Mysteries-580-Thumbnail.jpg"
+    },
+    {
+      "number": 581,
+      "title": "How Underground Stations Keep Their Floors Dry",
+      "description": "A railway station can be underground and still feel dry on a rainy day. It takes more than a roof. So beneath that everyday journey is a small engineering mystery: managing moisture without making the passenger experience feel complicated.",
+      "category": "Invisible Infrastructure",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 12988050,
+      "archive": "engineering-mysteries-archive-48",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-581-Captions.srt",
+          "role": "captions",
+          "size": 2814,
+          "sha256": "d0376aecb2d4ca7c91a8b1999f806b2c8398e229ce8306366dd3f5587c70999c",
+          "episode": 581,
+          "zip_path": "581/Engineering-Mysteries-581-Captions.srt",
+          "url": "media/581/Engineering-Mysteries-581-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-581-Credits.txt",
+          "role": "credits",
+          "size": 1388,
+          "sha256": "8091429ce10db044330a3a7ca2a79115e7e7d472b954a63ea93b6d031a65573b",
+          "episode": 581,
+          "zip_path": "581/Engineering-Mysteries-581-Credits.txt",
+          "url": "media/581/Engineering-Mysteries-581-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-581-How-Underground-Stations-Keep-Their-Floors-Dry.mp4",
+          "role": "video",
+          "size": 12524614,
+          "sha256": "1d9de2dc1478c91d40a125e5fa75b52698ad5943938caf3f36120ce3f36ea2eb",
+          "episode": 581,
+          "zip_path": "581/Engineering-Mysteries-581-How-Underground-Stations-Keep-Their-Floors-Dry.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-48/releases/download/archive-v1/Engineering-Mysteries-581-How-Underground-Stations-Keep-Their-Floors-Dry.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-581-Narration.txt",
+          "role": "narration",
+          "size": 1578,
+          "sha256": "09981ed0751f65b67a0d1577706e3e608faab92f57fcd584c8007b9699ed6d33",
+          "episode": 581,
+          "zip_path": "581/Engineering-Mysteries-581-Narration.txt",
+          "url": "media/581/Engineering-Mysteries-581-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-581-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 455924,
+          "sha256": "150cb00e88b98220f385b3e87620a4fa89c160f074f4c791b487fbaba6b19112",
+          "episode": 581,
+          "zip_path": "581/Engineering-Mysteries-581-Thumbnail.jpg",
+          "url": "media/581/Engineering-Mysteries-581-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-581-YouTube.txt",
+          "role": "youtube",
+          "size": 1732,
+          "sha256": "e9a9766df8faa045b6345eba6c75fa17c17c2145e53ddb6e6ae5b6fe8d16f665",
+          "episode": 581,
+          "zip_path": "581/Engineering-Mysteries-581-YouTube.txt",
+          "url": "media/581/Engineering-Mysteries-581-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-48/releases/download/archive-v1/Engineering-Mysteries-581-How-Underground-Stations-Keep-Their-Floors-Dry.mp4",
+      "sha256": "1d9de2dc1478c91d40a125e5fa75b52698ad5943938caf3f36120ce3f36ea2eb",
+      "bytes": 12524614,
+      "thumbnail": "media/581/Engineering-Mysteries-581-Thumbnail.jpg"
+    },
+    {
+      "number": 582,
+      "title": "Why Some Metro Tracks Rest on Floating Concrete",
+      "description": "Some railway tracks rest on concrete that engineers call a floating slab. But the huge slab isn't floating in water. So the next time a train passes underground, remember that sometimes a heavy slab is actually part of keeping vibrations under control.",
+      "category": "Invisible Infrastructure",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 10534713,
+      "archive": "engineering-mysteries-archive-48",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-582-Captions.srt",
+          "role": "captions",
+          "size": 2785,
+          "sha256": "cccce0e868ac206b114ff98b4afd2f2ca4ecb9cc9500ab0f9fc5ea85888c871a",
+          "episode": 582,
+          "zip_path": "582/Engineering-Mysteries-582-Captions.srt",
+          "url": "media/582/Engineering-Mysteries-582-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-582-Credits.txt",
+          "role": "credits",
+          "size": 1231,
+          "sha256": "8a5a61494e3516f21dde3889d4126aa8b0bb7fba0fd9631199f7f8412e8dc713",
+          "episode": 582,
+          "zip_path": "582/Engineering-Mysteries-582-Credits.txt",
+          "url": "media/582/Engineering-Mysteries-582-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-582-Narration.txt",
+          "role": "narration",
+          "size": 1617,
+          "sha256": "c88d7d98fe401cd93f209728ef712d274f944114c1b5fc1d29253b55ffd7715c",
+          "episode": 582,
+          "zip_path": "582/Engineering-Mysteries-582-Narration.txt",
+          "url": "media/582/Engineering-Mysteries-582-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-582-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 305482,
+          "sha256": "654c16644a9dd2a6341c078af62a0b3c14ffe2b3d1f15334ca68abf46fccd113",
+          "episode": 582,
+          "zip_path": "582/Engineering-Mysteries-582-Thumbnail.jpg",
+          "url": "media/582/Engineering-Mysteries-582-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-582-Why-Metro-Tracks-Rest-on-Floating-Concrete.mp4",
+          "role": "video",
+          "size": 10222009,
+          "sha256": "8b19e1228c38ac9fea1771b7a9bb36e0c9450f12719898af0f6a3d1b0b887154",
+          "episode": 582,
+          "zip_path": "582/Engineering-Mysteries-582-Why-Metro-Tracks-Rest-on-Floating-Concrete.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-48/releases/download/archive-v1/Engineering-Mysteries-582-Why-Metro-Tracks-Rest-on-Floating-Concrete.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-582-YouTube.txt",
+          "role": "youtube",
+          "size": 1589,
+          "sha256": "85a9591b8eef70f5234b05d8af85959d92d2d8720e222dce81fbef52f292a0d1",
+          "episode": 582,
+          "zip_path": "582/Engineering-Mysteries-582-YouTube.txt",
+          "url": "media/582/Engineering-Mysteries-582-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-48/releases/download/archive-v1/Engineering-Mysteries-582-Why-Metro-Tracks-Rest-on-Floating-Concrete.mp4",
+      "sha256": "8b19e1228c38ac9fea1771b7a9bb36e0c9450f12719898af0f6a3d1b0b887154",
+      "bytes": 10222009,
+      "thumbnail": "media/582/Engineering-Mysteries-582-Thumbnail.jpg"
+    },
+    {
+      "number": 583,
+      "title": "Why Underground Rail Stations Are Built With Curved Roofs",
+      "description": "Look up in some underground stations and you see enormous curved ceilings. Their shape can do more than look impressive. So those sweeping curves are not just decoration in every case. They can reflect a remarkable relationship between shape, material and force.",
+      "category": "Invisible Infrastructure",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 11244966,
+      "archive": "engineering-mysteries-archive-48",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-583-Captions.srt",
+          "role": "captions",
+          "size": 2748,
+          "sha256": "c48bf2417aedaeaa12c8346dd632a38a7bbcb4f2210a3d8d76a8eae077bc6cf6",
+          "episode": 583,
+          "zip_path": "583/Engineering-Mysteries-583-Captions.srt",
+          "url": "media/583/Engineering-Mysteries-583-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-583-Credits.txt",
+          "role": "credits",
+          "size": 1217,
+          "sha256": "a3e147c03813779cddc1511931c01a93855a6d74911cdce618aef5f7a7863693",
+          "episode": 583,
+          "zip_path": "583/Engineering-Mysteries-583-Credits.txt",
+          "url": "media/583/Engineering-Mysteries-583-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-583-Narration.txt",
+          "role": "narration",
+          "size": 1546,
+          "sha256": "d84e966b46c677243a8e8976dd74ff5ad91c1767cec905ab7e74a77d9c69b255",
+          "episode": 583,
+          "zip_path": "583/Engineering-Mysteries-583-Narration.txt",
+          "url": "media/583/Engineering-Mysteries-583-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-583-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 436319,
+          "sha256": "80af039557580b0d09856b69f9b49a2707c360512780c0d499aa2bc0da8436ae",
+          "episode": 583,
+          "zip_path": "583/Engineering-Mysteries-583-Thumbnail.jpg",
+          "url": "media/583/Engineering-Mysteries-583-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-583-Why-Underground-Rail-Stations-Have-Curved-Roofs.mp4",
+          "role": "video",
+          "size": 10801541,
+          "sha256": "220c8f5b037ced1170712d9971ca3b1d2be8437260e247f71f72f66c16658c08",
+          "episode": 583,
+          "zip_path": "583/Engineering-Mysteries-583-Why-Underground-Rail-Stations-Have-Curved-Roofs.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-48/releases/download/archive-v1/Engineering-Mysteries-583-Why-Underground-Rail-Stations-Have-Curved-Roofs.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-583-YouTube.txt",
+          "role": "youtube",
+          "size": 1595,
+          "sha256": "5d326f0e281e41a7d1b467a99ec31ee1b1745ff3ad4160404263b0a9afc01cb9",
+          "episode": 583,
+          "zip_path": "583/Engineering-Mysteries-583-YouTube.txt",
+          "url": "media/583/Engineering-Mysteries-583-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-48/releases/download/archive-v1/Engineering-Mysteries-583-Why-Underground-Rail-Stations-Have-Curved-Roofs.mp4",
+      "sha256": "220c8f5b037ced1170712d9971ca3b1d2be8437260e247f71f72f66c16658c08",
+      "bytes": 10801541,
+      "thumbnail": "media/583/Engineering-Mysteries-583-Thumbnail.jpg"
+    }
+  ]
+}
